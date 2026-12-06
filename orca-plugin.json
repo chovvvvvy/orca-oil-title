@@ -1,0 +1,17 @@
+{
+  "manifestVersion": 2,
+  "id": "oil-title",
+  "name": "Oil Title for Orca",
+  "version": "0.1.0",
+  "description": "Reuse oil-codex-title to name local native Codex chats after a successful turn.",
+  "license": "MIT",
+  "repository": "https://github.com/chovvvvvy/orca-oil-title",
+  "engines": { "orca": ">=1.4.291" },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "main.js",
+  "contributes": {
+    "events": [{ "on": "agent.status.changed" }]
+  },
+  "capabilities": [{ "kind": "agent:read" }]
+}
